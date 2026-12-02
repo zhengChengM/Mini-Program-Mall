@@ -1,0 +1,28 @@
+{
+  "bsonType": "object",
+  "required": ["user_id", "status", "total"],
+  "permission": {
+    "read": "doc.user_id == auth.uid",
+    "create": "auth.uid != null",
+    "update": "doc.user_id == auth.uid",
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "订单 ID" },
+    "user_id": { "bsonType": "string", "label": "用户 ID", "foreignKey": "uni-id-users._id" },
+    "no": { "bsonType": "string", "label": "订单号" },
+    "status": {
+      "bsonType": "string",
+      "label": "订单状态",
+      "enum": ["unpaid", "unshipped", "shipped", "unrated", "refund", "completed"]
+    },
+    "items": { "bsonType": "array", "label": "商品快照" },
+    "goodsTotal": { "bsonType": "double", "label": "商品金额" },
+    "discount": { "bsonType": "double", "label": "优惠金额" },
+    "freight": { "bsonType": "double", "label": "运费" },
+    "coupon_id": { "bsonType": "string", "label": "优惠券 ID" },
+    "total": { "bsonType": "double", "label": "实付金额" },
+    "express": { "bsonType": "object", "label": "物流信息" },
+    "created_at": { "bsonType": "timestamp", "label": "下单时间" }
+  }
+}

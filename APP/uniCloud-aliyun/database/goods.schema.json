@@ -1,0 +1,30 @@
+{
+  "bsonType": "object",
+  "required": ["name", "price", "category"],
+  "permission": {
+    "read": true,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": { "description": "ID，系统自动生成" },
+    "name": { "bsonType": "string", "label": "商品名称" },
+    "en": { "bsonType": "string", "label": "英文名" },
+    "subtitle": { "bsonType": "string", "label": "副标题" },
+    "category": { "bsonType": "string", "label": "分类标识" },
+    "price": { "bsonType": "double", "label": "售价" },
+    "originPrice": { "bsonType": "double", "label": "划线价" },
+    "sold": { "bsonType": "int", "label": "已售数量" },
+    "stock": { "bsonType": "int", "label": "库存" },
+    "rating": { "bsonType": "double", "label": "评分" },
+    "reviewCount": { "bsonType": "int", "label": "评价数" },
+    "tags": { "bsonType": "array", "label": "标签" },
+    "cover": { "bsonType": "string", "label": "封面图" },
+    "images": { "bsonType": "array", "label": "轮播图" },
+    "specs": { "bsonType": "array", "label": "规格" },
+    "intro": { "bsonType": "array", "label": "详情段落" },
+    "params": { "bsonType": "array", "label": "参数" },
+    "onSale": { "bsonType": "bool", "label": "是否上架", "defaultValue": true }
+  }
+}
