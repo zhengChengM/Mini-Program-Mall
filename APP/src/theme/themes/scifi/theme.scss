@@ -1,0 +1,759 @@
+/* 科技科幻（拾光）：深空底 + 霓虹青 + 网格 + 终端式排版 */
+.theme-scifi {
+  --paper: #050810;
+  --card: #0b1522;
+  --ink: #e8f8ff;
+  --ink-2: #a9c0d4;
+  --muted: #617a90;
+  --line: rgba(0, 229, 255, 0.16);
+
+  --green: #00e5ff;
+  --green-2: #00b8d4;
+  --clay: #ff3d8b;
+  --gold: #7cffcb;
+  --on-primary: #001018;
+
+  --surface-2: #0f1d2b;
+  --surface-3: #081320;
+
+  --serif: 'Rajdhani', 'Space Grotesk', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  --display-weight: 700;
+  --display-tracking: 2rpx;
+
+  --r-card: 6rpx;
+  --r-btn: 6rpx;
+  --r-sm: 4rpx;
+  --r-sheet: 14rpx;
+  --r-img: 4rpx;
+  --r-pill: 4rpx;
+
+  --card-border: 1rpx solid rgba(0, 229, 255, 0.22);
+  --shadow-card: 0 0 30rpx rgba(0, 229, 255, 0.08);
+}
+
+page .theme-scifi {
+  /* ---------- 基础 ---------- */
+  .page-body {
+    background-image: linear-gradient(rgba(0, 229, 255, 0.035) 1rpx, transparent 1rpx),
+      linear-gradient(90deg, rgba(0, 229, 255, 0.035) 1rpx, transparent 1rpx);
+    background-size: 48rpx 48rpx;
+  }
+  .serif {
+    font-weight: 700;
+    letter-spacing: 2rpx;
+  }
+  .eyebrow {
+    color: var(--green);
+    letter-spacing: 4rpx;
+    font-weight: 600;
+  }
+  .price {
+    color: var(--clay);
+    font-weight: 700;
+  }
+  .card {
+    background: rgba(11, 21, 34, 0.92);
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+    border-radius: 6rpx;
+    box-shadow: 0 0 30rpx rgba(0, 229, 255, 0.06);
+  }
+  .btn {
+    border: 1rpx solid rgba(0, 229, 255, 0.55);
+    border-radius: 6rpx;
+    font-weight: 600;
+    letter-spacing: 2rpx;
+  }
+  .btn--primary {
+    background: var(--green);
+    color: var(--on-primary);
+    box-shadow: 0 0 24rpx rgba(0, 229, 255, 0.35);
+  }
+  .btn--ghost {
+    background: rgba(0, 229, 255, 0.06);
+    color: var(--green);
+    border-color: rgba(0, 229, 255, 0.55);
+  }
+  .btn--light {
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  .tag {
+    background: rgba(0, 229, 255, 0.08);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.35);
+    border-radius: 4rpx;
+    letter-spacing: 1rpx;
+  }
+  .tag--clay {
+    background: rgba(255, 61, 139, 0.12);
+    color: var(--clay);
+    border-color: rgba(255, 61, 139, 0.4);
+  }
+  .section-head {
+    .title {
+      color: var(--ink);
+      letter-spacing: 2rpx;
+    }
+    .sub {
+      color: var(--muted);
+      letter-spacing: 2rpx;
+    }
+    .more {
+      color: var(--green);
+    }
+  }
+
+  /* ---------- 底部导航 ---------- */
+  .tabbar {
+    background: rgba(5, 8, 16, 0.96);
+    border-top: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .tab {
+    color: #4d6478;
+  }
+  .tab.active {
+    color: var(--green);
+  }
+  .tab-icon {
+    border-radius: 4rpx;
+  }
+  .tab.active .tab-icon {
+    background: rgba(0, 229, 255, 0.12);
+    box-shadow: 0 0 16rpx rgba(0, 229, 255, 0.4);
+  }
+  .tab-label {
+    letter-spacing: 1rpx;
+  }
+  .badge {
+    background: var(--clay);
+    border-radius: 4rpx;
+  }
+
+  /* ---------- 商品卡 ---------- */
+  .goods-card .thumb {
+    background: #081320;
+    border: 1rpx solid rgba(0, 229, 255, 0.22);
+    border-radius: 4rpx;
+  }
+  .goods-card .img {
+    filter: brightness(0.88) contrast(1.12) saturate(1.05);
+  }
+  .goods-card .badge {
+    background: rgba(0, 229, 255, 0.88);
+    color: #001018;
+    border-radius: 2rpx;
+    font-weight: 700;
+    letter-spacing: 1rpx;
+  }
+  .goods-card .name {
+    color: var(--ink);
+    letter-spacing: 1rpx;
+  }
+  .goods-card .sub {
+    color: var(--muted);
+  }
+  .goods-card .price {
+    color: var(--clay);
+  }
+
+  /* ---------- 首页 ---------- */
+  .brand-cn {
+    color: var(--ink);
+    letter-spacing: 6rpx;
+    text-shadow: 0 0 18rpx rgba(0, 229, 255, 0.5);
+  }
+  .brand-en {
+    color: var(--green);
+    letter-spacing: 2rpx;
+  }
+  .search-entry {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.28);
+    color: var(--muted);
+    border-radius: 6rpx;
+  }
+  .hero {
+    height: 800rpx;
+    margin: 0 32rpx;
+  }
+  .hero-slide {
+    border: 1rpx solid rgba(0, 229, 255, 0.35);
+    border-radius: 8rpx;
+    box-shadow: 0 0 40rpx rgba(0, 229, 255, 0.12);
+  }
+  .hero-slide::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+      180deg,
+      rgba(0, 229, 255, 0.07) 0,
+      rgba(0, 229, 255, 0.07) 1rpx,
+      transparent 1rpx,
+      transparent 6rpx
+    );
+  }
+  .hero-shade {
+    background: linear-gradient(180deg, rgba(5, 8, 16, 0.1) 30%, rgba(5, 8, 16, 0.9) 100%);
+  }
+  .eyebrow-light {
+    color: var(--green);
+    letter-spacing: 4rpx;
+  }
+  .hero-title .line {
+    color: #f2fdff;
+    text-shadow: 0 0 24rpx rgba(0, 229, 255, 0.45);
+    letter-spacing: 2rpx;
+    font-size: 58rpx;
+  }
+  .hero-desc {
+    color: var(--ink-2);
+  }
+  .hero-cta {
+    background: rgba(0, 229, 255, 0.12);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.6);
+    border-radius: 4rpx;
+    box-shadow: 0 0 20rpx rgba(0, 229, 255, 0.25);
+  }
+  .dot {
+    border-radius: 1rpx;
+    background: #223a4c;
+  }
+  .dot.on {
+    background: var(--green);
+    box-shadow: 0 0 10rpx rgba(0, 229, 255, 0.7);
+  }
+  .counter {
+    color: var(--muted);
+  }
+  .notes {
+    padding-top: 26rpx;
+  }
+  .note {
+    color: var(--ink-2);
+    letter-spacing: 2rpx;
+  }
+  .sep {
+    background: var(--green);
+    opacity: 0.6;
+  }
+  .rail-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.3);
+    background: #081320;
+  }
+  .rail-name {
+    color: var(--ink-2);
+    letter-spacing: 2rpx;
+  }
+  .editorial {
+    border: 1rpx solid rgba(0, 229, 255, 0.28);
+    box-shadow: 0 0 36rpx rgba(0, 229, 255, 0.1);
+  }
+  .editorial-shade {
+    background: linear-gradient(180deg, rgba(5, 8, 16, 0.2) 20%, rgba(5, 8, 16, 0.88) 100%);
+  }
+  .editorial-img {
+    filter: brightness(0.9) contrast(1.1);
+  }
+  .editorial-title {
+    color: #f2fdff;
+    text-shadow: 0 0 20rpx rgba(0, 229, 255, 0.35);
+  }
+  .editorial-desc {
+    color: var(--ink-2);
+  }
+  .editorial-cta {
+    color: var(--green);
+    border-color: rgba(0, 229, 255, 0.5);
+  }
+  .talent-card {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .talent-head .avatar {
+    border: 1rpx solid rgba(0, 229, 255, 0.4);
+  }
+  .quote-mark {
+    color: rgba(0, 229, 255, 0.5);
+  }
+  .talent-quote {
+    color: var(--ink);
+  }
+  .talent-desc {
+    color: var(--muted);
+  }
+  .mini-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .mini-price {
+    color: var(--clay);
+  }
+  .story {
+    padding: 28rpx;
+    background: rgba(11, 21, 34, 0.7);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+    border-radius: 6rpx;
+  }
+  .story-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.25);
+  }
+  .story-desc {
+    color: var(--ink-2);
+  }
+  .story-points .point {
+    color: var(--muted);
+  }
+  .dash {
+    background: var(--green);
+  }
+  .gift {
+    background: #0a1524;
+    border: 1rpx solid rgba(255, 61, 139, 0.3);
+    box-shadow: 0 0 32rpx rgba(255, 61, 139, 0.08);
+  }
+  .gift .eyebrow-light {
+    color: var(--clay);
+  }
+  .gift-title {
+    color: var(--ink);
+  }
+  .gift-desc {
+    color: var(--muted);
+  }
+  .gift-cta {
+    color: var(--green);
+  }
+  .gift-img {
+    filter: brightness(0.85) contrast(1.1);
+  }
+  .footer {
+    background: #03060b;
+    border-top: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .footer-brand {
+    color: var(--green);
+    text-shadow: 0 0 20rpx rgba(0, 229, 255, 0.4);
+  }
+  .footer-en,
+  .footer-copy {
+    color: var(--muted);
+  }
+
+  /* ---------- 发现 ---------- */
+  .title {
+    color: var(--ink);
+    letter-spacing: 2rpx;
+  }
+  .en {
+    color: var(--green);
+  }
+  .filter-entry {
+    background: rgba(0, 229, 255, 0.1);
+    border: 1rpx solid rgba(0, 229, 255, 0.5);
+    color: var(--green);
+  }
+  .search-box {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.25);
+    color: var(--muted);
+  }
+  .search-input {
+    color: var(--ink);
+  }
+  .hot-word {
+    background: rgba(11, 21, 34, 0.8);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+    color: var(--ink-2);
+  }
+  .tab {
+    color: var(--muted);
+  }
+  .tab.on {
+    color: var(--green);
+  }
+  .tab.on::after {
+    background: var(--green);
+    box-shadow: 0 0 10rpx rgba(0, 229, 255, 0.6);
+  }
+  .type-entry {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--green);
+  }
+  .strip-chip {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--green);
+  }
+  .result-tip {
+    color: var(--muted);
+  }
+  .sk-img,
+  .sk-line {
+    background: #0f1d2b;
+  }
+
+  /* ---------- 详情 ---------- */
+  .nav-btn {
+    background: rgba(11, 21, 34, 0.75);
+    border: 1rpx solid rgba(0, 229, 255, 0.35);
+    color: var(--ink);
+  }
+  .gallery {
+    background: #081320;
+    border-bottom: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .gallery-img {
+    filter: brightness(0.9) contrast(1.1);
+  }
+  .gallery-index {
+    background: rgba(0, 229, 255, 0.15);
+    color: var(--green);
+  }
+  .sheet {
+    background: var(--paper);
+  }
+  .sheet .tag {
+    background: rgba(0, 229, 255, 0.08);
+  }
+  .fav-btn.on {
+    color: var(--green);
+  }
+  .rows .row {
+    border-color: rgba(0, 229, 255, 0.12);
+  }
+  .talent {
+    background: rgba(11, 21, 34, 0.85);
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .talent-avatar {
+    border: 1rpx solid rgba(0, 229, 255, 0.35);
+  }
+  .detail-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+    border-radius: 4rpx;
+  }
+  .params .param {
+    border-color: rgba(0, 229, 255, 0.1);
+  }
+  .avatar {
+    color: var(--ink-2);
+  }
+  .star.on {
+    color: var(--green);
+  }
+  .rec-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+    border-radius: 2rpx;
+  }
+  .bottom-bar {
+    background: rgba(5, 8, 16, 0.97);
+    border-top: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .cart-btn {
+    background: rgba(0, 229, 255, 0.06);
+    color: var(--green);
+  }
+  .buy-btn {
+    background: var(--green);
+    color: var(--on-primary);
+    box-shadow: 0 0 20rpx rgba(0, 229, 255, 0.35);
+  }
+  .cart-badge {
+    background: var(--clay);
+  }
+
+  /* ---------- 购物车 ---------- */
+  .item {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .check {
+    border-color: rgba(0, 229, 255, 0.5);
+    background: transparent;
+  }
+  .check.on {
+    background: var(--green);
+    border-color: var(--green);
+  }
+  .thumb {
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .panel {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .coupon-tag {
+    background: rgba(0, 229, 255, 0.1);
+    color: var(--green);
+  }
+  .coupon-tag--empty {
+    background: var(--surface-2);
+    color: var(--muted);
+  }
+  .checkout {
+    background: rgba(5, 8, 16, 0.97);
+    border-top: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .checkout-btn {
+    background: var(--green);
+    color: var(--on-primary);
+  }
+  .manage-delete {
+    color: var(--clay);
+    border-color: rgba(255, 61, 139, 0.5);
+  }
+
+  /* ---------- 个人中心 ---------- */
+  .avatar {
+    border: 1rpx solid rgba(0, 229, 255, 0.5);
+    box-shadow: 0 0 24rpx rgba(0, 229, 255, 0.18);
+  }
+  .avatar--empty {
+    background: #0f1d2b;
+    color: var(--green);
+  }
+  .level {
+    background: rgba(0, 229, 255, 0.15);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.4);
+  }
+  .login-btn {
+    background: rgba(0, 229, 255, 0.12);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.45);
+  }
+  .wallet {
+    background: linear-gradient(135deg, #0b2233 0%, #071726 60%, #04101c 100%);
+    border: 1rpx solid rgba(0, 229, 255, 0.4);
+    box-shadow: 0 0 40rpx rgba(0, 229, 255, 0.12);
+    color: var(--ink);
+  }
+  .wallet-orb {
+    border-color: rgba(0, 229, 255, 0.18);
+  }
+  .wallet-label,
+  .wallet-more,
+  .stat-label {
+    color: var(--muted);
+  }
+  .balance-num {
+    color: var(--green);
+    text-shadow: 0 0 20rpx rgba(0, 229, 255, 0.4);
+  }
+  .order-icon {
+    background: #0f1d2b;
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .order-badge {
+    background: var(--clay);
+  }
+  .promo {
+    background: linear-gradient(135deg, rgba(0, 229, 255, 0.12), rgba(255, 61, 139, 0.08));
+    border: 1rpx solid rgba(0, 229, 255, 0.25);
+  }
+  .promo-eyebrow {
+    color: var(--green);
+  }
+  .promo-title {
+    color: var(--ink);
+  }
+  .promo-cta {
+    color: var(--green);
+    border-color: rgba(0, 229, 255, 0.5);
+    border-radius: 4rpx;
+  }
+  .menu-glyph {
+    background: #0f1d2b;
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .footer-line,
+  .footer-version {
+    color: var(--muted);
+  }
+
+  /* ---------- 订单 / 收藏 / 钱包 / 推广 / 设置 ---------- */
+  .tabs {
+    border-bottom: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .order {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .goods-img {
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .express {
+    background: #0f1d2b;
+    color: var(--ink-2);
+  }
+  .action {
+    border-color: rgba(0, 229, 255, 0.35);
+    color: var(--ink-2);
+  }
+  .action.primary {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--on-primary);
+  }
+  .favorites .item {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .hero {
+    background: linear-gradient(135deg, #0b2233 0%, #061523 70%, #03101c 100%);
+    border: 1rpx solid rgba(0, 229, 255, 0.35);
+    color: var(--ink);
+  }
+  .orb,
+  .ring {
+    border-color: rgba(0, 229, 255, 0.2);
+  }
+  .hero-label,
+  .desc {
+    color: var(--muted);
+  }
+  .hero-btn {
+    background: rgba(0, 229, 255, 0.12);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.45);
+  }
+  .hero-btn--ghost {
+    background: transparent;
+    color: var(--ink-2);
+    border-color: rgba(0, 229, 255, 0.25);
+  }
+  .stats {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+  }
+  .code-box {
+    background: rgba(0, 229, 255, 0.06);
+    border-color: rgba(0, 229, 255, 0.3);
+  }
+  .code-value {
+    color: var(--green);
+  }
+  .code-btn {
+    background: rgba(0, 229, 255, 0.15);
+    color: var(--green);
+    border: 1rpx solid rgba(0, 229, 255, 0.45);
+  }
+  .record-amount {
+    color: var(--clay);
+  }
+  .danger-btn {
+    border-color: rgba(255, 61, 139, 0.5);
+    color: var(--clay);
+  }
+  .logout {
+    background: rgba(11, 21, 34, 0.9);
+    border: 1rpx solid rgba(0, 229, 255, 0.18);
+    color: var(--ink-2);
+  }
+
+  /* ---------- 登录 ---------- */
+  .back {
+    background: rgba(11, 21, 34, 0.8);
+    border: 1rpx solid rgba(0, 229, 255, 0.3);
+    color: var(--ink);
+  }
+  .auth .brand,
+  .auth .brand-en {
+    color: var(--green);
+    text-shadow: 0 0 18rpx rgba(0, 229, 255, 0.4);
+  }
+  .auth .card {
+    background: rgba(11, 21, 34, 0.92);
+  }
+  .social-circle {
+    background: #0f1d2b !important;
+    border: 1rpx solid rgba(0, 229, 255, 0.3);
+    border-radius: 4rpx;
+  }
+  .social-glyph {
+    color: var(--green);
+  }
+  .check {
+    border-color: rgba(0, 229, 255, 0.4);
+  }
+  .check.on {
+    background: var(--green);
+  }
+  .submit {
+    background: var(--green);
+    color: var(--on-primary);
+  }
+
+  /* ---------- 弹层 / 组件 ---------- */
+  .popup-mask {
+    background: rgba(0, 6, 12, 0.7);
+  }
+  .popup-panel {
+    background: #0b1522;
+    border-top: 1rpx solid rgba(0, 229, 255, 0.3);
+  }
+  .popup-title {
+    color: var(--ink);
+    letter-spacing: 2rpx;
+  }
+  .popup-close {
+    background: rgba(0, 229, 255, 0.08);
+    border: 1rpx solid rgba(0, 229, 255, 0.25);
+    color: var(--ink-2);
+  }
+  .stepper {
+    background: #0f1d2b;
+    border-color: rgba(0, 229, 255, 0.25);
+    color: var(--ink);
+  }
+  .coupon {
+    background: rgba(11, 21, 34, 0.9);
+    border-color: rgba(0, 229, 255, 0.18);
+  }
+  .coupon.on {
+    background: rgba(0, 229, 255, 0.08);
+    border-color: rgba(0, 229, 255, 0.5);
+  }
+  .coupon .amount .num {
+    color: var(--clay);
+  }
+  .radio {
+    border-color: rgba(0, 229, 255, 0.4);
+  }
+  .radio.checked {
+    background: var(--green);
+    border-color: var(--green);
+  }
+  .chip {
+    background: #0f1d2b;
+    color: var(--ink-2);
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .chip.on {
+    background: rgba(0, 229, 255, 0.15);
+    color: var(--green);
+    border-color: rgba(0, 229, 255, 0.5);
+  }
+  .range-input {
+    background: #0f1d2b;
+    color: var(--ink);
+    border: 1rpx solid rgba(0, 229, 255, 0.2);
+  }
+  .share .circle {
+    border: 1rpx solid rgba(0, 229, 255, 0.3);
+    background: #0f1d2b !important;
+    color: var(--green) !important;
+  }
+  .share .glyph {
+    color: var(--green);
+  }
+  .shape {
+    background: #0f1d2b;
+    border: 1rpx solid rgba(0, 229, 255, 0.25);
+  }
+}

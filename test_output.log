@@ -1,0 +1,28 @@
+﻿powershell : At D:\desktop\小程序商城\test_api.ps1:154 char:88
+所在位置 行:15 字符: 1394
++ ... M = 'dumb'; powershell -ExecutionPolicy Bypass -File "d:\desktop\小程序商 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (At D:\desktop\小...ps1:154 char:88:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
++ ...  GET mall/orders' -Url "$base/api/v1/mall/orders?theme=shiye&status=a ...
++                                                                 ~
+The ampersand (&) character is not allowed. The & operator is reserved for future use; wrap an ampersand in double quot
+ation marks ("&") to pass it as part of a string.
+At D:\desktop\小程序商城\test_api.ps1:157 char:131
++ ...  -Url "$base/api/v1/mall/orders/$orderId/pay?usePoints=false&payMetho ...
++                                                                 ~
+The ampersand (&) character is not allowed. The & operator is reserved for future use; wrap an ampersand in double quot
+ation marks ("&") to pass it as part of a string.
+At D:\desktop\小程序商城\test_api.ps1:171 char:95
++ ... upons/mine' -Url "$base/api/v1/mall/coupons/mine?theme=shiye&status=a ...
++                                                                 ~
+The ampersand (&) character is not allowed. The & operator is reserved for future use; wrap an ampersand in double quot
+ation marks ("&") to pass it as part of a string.
+At D:\desktop\小程序商城\test_api.ps1:66 char:8
++ } else {
++        ~
+Missing closing '}' in statement block or type definition.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : AmpersandNotAllowed
+ 

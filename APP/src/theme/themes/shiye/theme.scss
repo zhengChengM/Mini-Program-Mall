@@ -1,0 +1,32 @@
+/* 山野自然：现有视觉风格的完整设计令牌 */
+.theme-shiye {
+  --paper: #f5f0e7;
+  --card: #fdfbf6;
+  --ink: #1d221c;
+  --ink-2: #4b5148;
+  --muted: #8c8a7f;
+  --line: rgba(29, 34, 28, 0.09);
+
+  --green: #1f3a2e;
+  --green-2: #2c5344;
+  --clay: #b65c3f;
+  --gold: #c7a469;
+  --on-primary: #f7f2e8;
+
+  --surface-2: #f2ece0;
+  --surface-3: #ece5d8;
+
+  --serif: 'Songti SC', 'STSong', 'Noto Serif SC', 'Source Han Serif SC', Georgia, serif;
+  --display-weight: 400;
+  --display-tracking: 1rpx;
+
+  --r-card: 28rpx;
+  --r-btn: 46rpx;
+  --r-sm: 8rpx;
+  --r-sheet: 36rpx;
+  --r-img: 24rpx;
+  --r-pill: 999rpx;
+
+  --card-border: 1rpx solid rgba(29, 34, 28, 0.09);
+  --shadow-card: none;
+}

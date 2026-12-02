@@ -1,0 +1,43 @@
+/* ============================================================
+   拾野 · 中台设计令牌
+   与移动端 themes/shiye 保持一致：暖纸感、墨绿、陶土色、宋体标题
+   ============================================================ */
+:root {
+  --paper: #f5f0e7;
+  --paper-deep: #efe8db;
+  --card: #fdfbf6;
+  --ink: #1d221c;
+  --ink-2: #4b5148;
+  --muted: #7c796d;
+  --line: rgba(29, 34, 28, 0.09);
+  --line-strong: rgba(29, 34, 28, 0.16);
+
+  --green: #1f3a2e;
+  --green-2: #2c5344;
+  --green-soft: rgba(31, 58, 46, 0.07);
+  --clay: #b65c3f;
+  --clay-soft: rgba(182, 92, 63, 0.09);
+  --gold: #c7a469;
+  --gold-soft: rgba(199, 164, 105, 0.16);
+
+  --surface-2: #f2ece0;
+  --surface-3: #ece5d8;
+  --sidebar: #1f3a2e;
+  --on-green: #f7f2e8;
+
+  --serif: 'Songti SC', 'STSong', 'SimSun', '宋体', 'Noto Serif SC', 'Source Han Serif SC', Georgia,
+    serif;
+  --sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', 'Noto Sans SC',
+    'Microsoft YaHei', Arial, sans-serif;
+
+  --r-lg: 16px;
+  --r-md: 12px;
+  --r-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(29, 34, 28, 0.04);
+  --shadow-md: 0 10px 30px -12px rgba(29, 34, 28, 0.22);
+  --shadow-lg: 0 24px 70px -20px rgba(29, 34, 28, 0.32);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --topbar-h: 64px;
+  --sidebar-w: 236px;
+}

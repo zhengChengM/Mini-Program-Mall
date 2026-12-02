@@ -1,0 +1,7 @@
+{
+  "name": "mall",
+  "version": "1.0.0",
+  "description": "拾野商城统一数据云函数",
+  "main": "index.js",
+  "dependencies": {}
+}
